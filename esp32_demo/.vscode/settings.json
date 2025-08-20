@@ -1,0 +1,48 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "d:\\Software\\Espressif\\frameworks\\esp-idf-v5.1.2",
+  "idf.pythonInstallPath": "d:\\Software\\Espressif\\tools\\tools\\idf-python\\3.11.2\\python.exe",
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+
+  "idf.customExtraPaths": "D:\\Software\\Espressif\\tools\\xtensa-esp-elf-gdb\\12.1_20221002\\xtensa-esp-elf-gdb\\bin",
+  "idf.portWin": "COM5",
+  "idf.toolsPathWin": "d:\\Software\\Espressif\\tools",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s3"
+  },
+  "clangd.path": "d:\\Software\\Espressif\\tools\\tools\\esp-clang\\15.0.0-23786128ae\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=d:\\Software\\Espressif\\tools\\tools\\xtensa-esp32-elf\\esp-12.2.0_20230208\\xtensa-esp32-elf\\bin\\xtensa-esp32-elf-gcc.exe",
+    "--compile-commands-dir=${workspaceFolder}\\build"
+  ],
+  "files.associations": {
+    "stdio.h": "c",
+    "freertos.h": "c",
+    "task.h": "c",
+    "nvs_flash.h": "c",
+    "led.h": "c",
+    "random": "c",
+    "key.h": "c",
+    "*.inc": "c",
+    "bit": "c",
+    "compare": "c",
+    "cstddef": "c",
+    "string": "c",
+    "limits": "c",
+    "memory": "c",
+    "new": "c",
+    "functional": "c",
+    "gpio.h": "c",
+    "exit.h": "c",
+    "numbers": "c",
+    "complex": "c",
+    "uart.h": "c",
+    "string.h": "c",
+    "array": "c",
+    "string_view": "c"
+  },
+  "idf.flashType": "UART"
+}
